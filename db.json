@@ -1,0 +1,34 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Why every developer should keep a journal",
+      "author": "Aanya Sen",
+      "content": "Writing things down is the cheapest debugging tool there is. When you describe a problem in plain words, the answer often appears before you finish the sentence.\n\nStart small: three lines at the end of the day. What did I try? What worked? What am I still stuck on? After a month you will have a searchable history of your own thinking.",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900",
+      "video": "https://www.youtube.com/watch?v=ITyw_zSBl-I",
+      "createdAt": "2026-11-20T09:30:00.000Z",
+      "updatedAt": "2026-12-12T08:34:56.265Z"
+    },
+    {
+      "id": 2,
+      "title": "A weekend in the hills: what I packed and what I wished I hadn't",
+      "author": "Rohan Mukherjee",
+      "content": "Pack light, then remove one more thing. The hills reward people who carry less and notice more.\n\nWhat I used every hour: a warm layer, a refillable bottle and a paper map. What stayed at the bottom of the bag: three books, a second pair of jeans and a speaker.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBPfLSmHVrZls32AHFYM2TQ2KlfQTfvXUxkmI2aL0G5Q&s=10",
+      "video": "https://www.youtube.com/watch?v=7Mnb1p_Yfjo",
+      "createdAt": "2026-12-02T14:10:00.000Z",
+      "updatedAt": "2026-12-12T08:33:32.855Z"
+    },
+    {
+      "id": 3,
+      "title": "Five-minute tomato curry for busy evenings",
+      "author": "Meera Das",
+      "content": "Heat oil, crackle cumin seeds, add chopped onion and let it turn golden. Stir in ginger-garlic paste, turmeric, chilli and four ripe tomatoes. Cover and cook until the tomatoes collapse.\n\nFinish with salt, a pinch of sugar and fresh coriander. Serve with hot rice or rotis.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6TKunGInB1Kdw6FNIRz-shMlyWBIY0zKeVOc6PCkKHg&s=10",
+      "video": "https://www.youtube.com/shorts/CvdEYeSz6aE",
+      "createdAt": "2026-12-09T18:45:00.000Z",
+      "updatedAt": "2026-12-12T08:31:44.228Z"
+    }
+  ]
+}
